@@ -1,16 +1,17 @@
-## Hi there 👋
+# lumolab ☀️
 
-<!--
-**luccamottaa/luccamottaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Apps e sites feitos em Manaus 🇧🇷
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌧️ PLUVIA
+Clima do Brasil: previsão da tua cidade, radar de chuva ao vivo, alertas oficiais e o ZENITH, nosso motor próprio de previsão.
+
+👉 [pluviaweather.com.br](https://pluviaweather.com.br)
+
+### 🎧 VYBE
+Charts musicais, rankings por país e histórico de posições.
+
+---
+
+Desenvolvido pela **LumoLab** — feito em Manaus, Amazonas.
